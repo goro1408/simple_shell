@@ -1,5 +1,10 @@
 # C - Simple Shell
 
+Written by [Gabriel Rivera](https://github.com/Gabyriv) and
+[Adrian Santiago](https://github.com/sigidibau) at Holberton School in August
+2024. I did not write this code. This is a copy of
+[their repository](https://github.com/Gabyriv/holbertonschool-simple_shell).
+
 
 # Description
 simple UNIX command interpreter.
@@ -47,4 +52,5 @@ $
 ```
 ## Authors
 
-- [@goro1408](https://github.com/goro1408)
+- [@Sigidibau](https://github.com/sigidibau)
+- [@Gabyriv](https://github.com/Gabyriv)
